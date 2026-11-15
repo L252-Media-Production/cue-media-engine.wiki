@@ -2,6 +2,8 @@
 
 Start and end points, fades at A and B, Precision, Loop A-B preview.
 
+![The trim dialog: A and B markers on the waveform, fades, precision step and preview buttons](images/trim-dialog.png)
+
 ### A and B points (trim a track)
 Press the bracket icon on a track row, or the same bracket icon on the Cue panel's button row, to open the trim window. It shows the
 waveform; drag the green **A** (start) and red **B** (end) markers, or type times like `1:23.5`, or play the preview and press **Set A** / **Set B** at the moment you hear the spot. Everything outside the

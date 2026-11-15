@@ -2,6 +2,8 @@
 
 Uploading and organising audio, building playlists, folders, favorites and hidden folders.
 
+![Two playlists: header with progress, a playing row, and a trimmed track with its A-B badge](images/playlists.png)
+
 - **Library** (left of the web page): every audio file is stored **once**, in `media/library/`. Upload with
   the orange upload button beside the library search box (choose Files or Folder) or by dragging files and folders together anywhere onto the library. A folder becomes a new library folder, keeping any folders inside it; wav, mp3, ogg and flac files are uploaded as they are; with ffmpeg installed, many more formats are accepted too (see **ffmpeg (optional)** below). Hidden files are skipped. Drop a folder onto an existing library folder to put it inside that folder. Files being uploaded appear as rows at the top of the library with a progress bar (a failed one stays until you click it). Each file in a playlist shows a small badge with the number of playlists using it; click the badge to jump to the track in each of those playlists in turn (the reverse of the coloured flag on a playlist row, which jumps to the track in the library). The cross on a folder deletes it; if it is not empty you are asked to confirm, and everything in it is deleted and removed from the playlists.
   Uploading a file whose contents are already in the library reuses the existing file instead of storing a copy.
