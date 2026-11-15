@@ -1,6 +1,6 @@
 # Live input (Duck only)
 
-Duck the playlist audio while someone talks on a microphone input. Design notes are in `docs/live-input-design.md`.
+Duck the playlist audio while someone talks on a microphone input. Design notes are in [live-input-design.md](https://github.com/L252-Media-Production/cue-media-engine/blob/main/docs/live-input-design.md).
 
 The player can listen to **one input channel** and turn the playlist audio down while someone talks (a presenter's microphone arriving on a Dante channel, or on a separate analog interface), then bring it back. It is **Duck only** for now: the input is only analysed, **never mixed into the Live output**, so Live is untouched. (Playing the input as a playlist item is not available yet.)
 
